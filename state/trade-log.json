@@ -4667,6 +4667,50 @@
       "reason": "Dropped off the trending list",
       "timestamp": "2026-12-01T03:43:27.393Z",
       "matchedBuyId": "buy-1795816388528-NOK-32768"
+    },
+    {
+      "id": "buy-1796096608472-SMMT-132873",
+      "kind": "buy",
+      "symbol": "SMMT",
+      "qty": 1,
+      "price": 20.405,
+      "notional": 20.41,
+      "reason": "Newly appeared on the trending list",
+      "timestamp": "2026-12-01T03:43:28.472Z",
+      "orderId": "3ff3546e-d7fb-427e-859c-ffd4c15317ad"
+    },
+    {
+      "id": "buy-1796096608483-KORU-263894",
+      "kind": "buy",
+      "symbol": "KORU",
+      "qty": 4,
+      "price": 7.28,
+      "notional": 29.12,
+      "reason": "Newly appeared on the trending list",
+      "timestamp": "2026-12-01T03:43:28.483Z",
+      "orderId": "e5a9da6a-defb-4170-b887-7fa15af8f49c"
+    },
+    {
+      "id": "buy-1796096608494-APLD-64455",
+      "kind": "buy",
+      "symbol": "APLD",
+      "qty": 2,
+      "price": 13.87,
+      "notional": 27.74,
+      "reason": "Newly appeared on the trending list",
+      "timestamp": "2026-12-01T03:43:28.494Z",
+      "orderId": "f865c2c7-04ab-4942-bc2f-4b4abc91b825"
+    },
+    {
+      "id": "buy-1796096608503-BB-633379",
+      "kind": "buy",
+      "symbol": "BB",
+      "qty": 3,
+      "price": 9.55,
+      "notional": 28.65,
+      "reason": "Newly appeared on the trending list",
+      "timestamp": "2026-12-01T03:43:28.503Z",
+      "orderId": "2769f08a-4222-40b9-bb4f-7a070fef7574"
     }
   ]
 }
