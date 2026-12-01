@@ -4622,6 +4622,18 @@
       "reason": "Newly appeared on the trending list",
       "timestamp": "2026-11-27T21:53:08.528Z",
       "orderId": "3d793042-f7c2-4c17-8680-0627451a9b73"
+    },
+    {
+      "id": "sell-1796096606184-KORU-510264",
+      "kind": "sell",
+      "symbol": "KORU",
+      "qty": 5,
+      "price": 7.1,
+      "realizedPl": 5.3,
+      "reason": "Take-profit target hit automatically",
+      "timestamp": "2026-11-30T14:38:02.199521Z",
+      "orderId": "98eae886-03fe-4df4-93c6-21001e8a1594",
+      "matchedBuyId": "buy-1795816388507-KORU-250458"
     }
   ]
 }
