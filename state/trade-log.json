@@ -4746,6 +4746,28 @@
       "reason": "Dropped off the trending list",
       "timestamp": "2026-12-02T11:42:06.211Z",
       "matchedBuyId": "buy-1796096608483-KORU-263894"
+    },
+    {
+      "id": "buy-1796211727512-SMMT-973108",
+      "kind": "buy",
+      "symbol": "SMMT",
+      "qty": 1,
+      "price": 23.22,
+      "notional": 23.22,
+      "reason": "Newly appeared on the trending list",
+      "timestamp": "2026-12-02T11:42:07.512Z",
+      "orderId": "39c8f42d-e0a6-487a-95fd-074279e052d0"
+    },
+    {
+      "id": "buy-1796211727523-RKT-746999",
+      "kind": "buy",
+      "symbol": "RKT",
+      "qty": 2,
+      "price": 15.07,
+      "notional": 30.14,
+      "reason": "Newly appeared on the trending list",
+      "timestamp": "2026-12-02T11:42:07.523Z",
+      "orderId": "faa18916-d9d9-411d-b289-ee1883d2f84c"
     }
   ]
 }
