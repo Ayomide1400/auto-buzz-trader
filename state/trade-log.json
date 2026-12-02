@@ -4711,6 +4711,30 @@
       "reason": "Newly appeared on the trending list",
       "timestamp": "2026-12-01T03:43:28.503Z",
       "orderId": "2769f08a-4222-40b9-bb4f-7a070fef7574"
+    },
+    {
+      "id": "sell-1796211725145-SMMT-811727",
+      "kind": "sell",
+      "symbol": "SMMT",
+      "qty": 1,
+      "price": 22.5,
+      "realizedPl": 2.09,
+      "reason": "Take-profit target hit automatically",
+      "timestamp": "2026-12-01T15:39:36.33541Z",
+      "orderId": "7f08160e-cb5d-4503-98fa-588c1ce3213c",
+      "matchedBuyId": "buy-1796096608472-SMMT-132873"
+    },
+    {
+      "id": "sell-1796211725159-APLD-679865",
+      "kind": "sell",
+      "symbol": "APLD",
+      "qty": 2,
+      "price": 15.265,
+      "realizedPl": 2.79,
+      "reason": "Take-profit target hit automatically",
+      "timestamp": "2026-12-01T14:58:38.647028Z",
+      "orderId": "4d58cfbe-26d5-414a-8501-bd7b5055b9ca",
+      "matchedBuyId": "buy-1796096608494-APLD-64455"
     }
   ]
 }
