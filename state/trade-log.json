@@ -4735,6 +4735,17 @@
       "timestamp": "2026-12-01T14:58:38.647028Z",
       "orderId": "4d58cfbe-26d5-414a-8501-bd7b5055b9ca",
       "matchedBuyId": "buy-1796096608494-APLD-64455"
+    },
+    {
+      "id": "sell-1796211726211-KORU-890516",
+      "kind": "sell",
+      "symbol": "KORU",
+      "qty": 4,
+      "price": 7.48,
+      "realizedPl": -0.32,
+      "reason": "Dropped off the trending list",
+      "timestamp": "2026-12-02T11:42:06.211Z",
+      "matchedBuyId": "buy-1796096608483-KORU-263894"
     }
   ]
 }
