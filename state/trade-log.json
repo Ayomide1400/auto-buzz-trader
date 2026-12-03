@@ -4768,6 +4768,30 @@
       "reason": "Newly appeared on the trending list",
       "timestamp": "2026-12-02T11:42:07.523Z",
       "orderId": "faa18916-d9d9-411d-b289-ee1883d2f84c"
+    },
+    {
+      "id": "sell-1796312762917-BB-843523",
+      "kind": "sell",
+      "symbol": "BB",
+      "qty": 3,
+      "price": 10.58,
+      "realizedPl": 3.09,
+      "reason": "Take-profit target hit automatically",
+      "timestamp": "2026-12-02T18:25:02.559081Z",
+      "orderId": "c624e4d2-0753-447d-b409-05d764d5bb90",
+      "matchedBuyId": "buy-1796096608503-BB-633379"
+    },
+    {
+      "id": "sell-1796312763249-SMMT-757490",
+      "kind": "sell",
+      "symbol": "SMMT",
+      "qty": 1,
+      "price": 26.03,
+      "realizedPl": 2.81,
+      "reason": "Take-profit target hit automatically",
+      "timestamp": "2026-12-02T14:33:51.891557Z",
+      "orderId": "c450d9f2-6961-4d2e-b62a-c98e3711b532",
+      "matchedBuyId": "buy-1796211727512-SMMT-973108"
     }
   ]
 }
