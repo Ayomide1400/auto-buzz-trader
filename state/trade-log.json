@@ -4792,6 +4792,17 @@
       "timestamp": "2026-12-02T14:33:51.891557Z",
       "orderId": "c450d9f2-6961-4d2e-b62a-c98e3711b532",
       "matchedBuyId": "buy-1796211727512-SMMT-973108"
+    },
+    {
+      "id": "sell-1796312765367-RKT-669500",
+      "kind": "sell",
+      "symbol": "RKT",
+      "qty": 2,
+      "price": 14.985,
+      "realizedPl": -1.83,
+      "reason": "Dropped off the trending list",
+      "timestamp": "2026-12-03T15:46:05.367Z",
+      "matchedBuyId": "buy-1796211727523-RKT-746999"
     }
   ]
 }
