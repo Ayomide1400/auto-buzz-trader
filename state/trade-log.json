@@ -4892,6 +4892,30 @@
       "reason": "Newly appeared on the trending list",
       "timestamp": "2026-12-04T08:54:46.747Z",
       "orderId": "187288dd-9277-4dcb-a2dc-6cbb144f6bdc"
+    },
+    {
+      "id": "sell-1796419572541-QUBT-476356",
+      "kind": "sell",
+      "symbol": "QUBT",
+      "qty": 5,
+      "price": 5.89,
+      "realizedPl": -1.55,
+      "reason": "Stop-loss triggered automatically",
+      "timestamp": "2026-12-04T19:51:51.746869Z",
+      "orderId": "2307759e-2de5-46bb-9d01-f60ba0be37d5",
+      "matchedBuyId": "buy-1796374486734-QUBT-799039"
+    },
+    {
+      "id": "sell-1796419572553-INFQ-867146",
+      "kind": "sell",
+      "symbol": "INFQ",
+      "qty": 3,
+      "price": 9.603333,
+      "realizedPl": -1.52,
+      "reason": "Stop-loss triggered automatically",
+      "timestamp": "2026-12-04T19:55:26.583707Z",
+      "orderId": "642f20b5-7cae-4e74-b60b-2f271dca4d97",
+      "matchedBuyId": "buy-1796374486747-INFQ-229199"
     }
   ]
 }
