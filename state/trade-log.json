@@ -4870,6 +4870,28 @@
       "reason": "Dropped off the trending list",
       "timestamp": "2026-12-04T08:54:45.544Z",
       "matchedBuyId": "buy-1796312766880-IONQ-227138"
+    },
+    {
+      "id": "buy-1796374486734-QUBT-799039",
+      "kind": "buy",
+      "symbol": "QUBT",
+      "qty": 5,
+      "price": 6.2,
+      "notional": 31,
+      "reason": "Newly appeared on the trending list",
+      "timestamp": "2026-12-04T08:54:46.734Z",
+      "orderId": "ff2d0a65-9b5b-467d-9bd3-e472be319666"
+    },
+    {
+      "id": "buy-1796374486747-INFQ-229199",
+      "kind": "buy",
+      "symbol": "INFQ",
+      "qty": 3,
+      "price": 10.11,
+      "notional": 30.33,
+      "reason": "Newly appeared on the trending list",
+      "timestamp": "2026-12-04T08:54:46.747Z",
+      "orderId": "187288dd-9277-4dcb-a2dc-6cbb144f6bdc"
     }
   ]
 }
