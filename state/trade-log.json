@@ -4836,6 +4836,18 @@
       "reason": "Newly appeared on the trending list",
       "timestamp": "2026-12-03T15:46:07.236Z",
       "orderId": "a8ce1970-e0d5-47e5-adf6-9c3caa497434"
+    },
+    {
+      "id": "sell-1796374484354-QUBT-56401",
+      "kind": "sell",
+      "symbol": "QUBT",
+      "qty": 5,
+      "price": 5.91,
+      "realizedPl": -1.55,
+      "reason": "Stop-loss triggered automatically",
+      "timestamp": "2026-12-03T16:27:56.608894Z",
+      "orderId": "6d0e77af-0f3f-4d84-954a-33fbd46a0768",
+      "matchedBuyId": "buy-1796312767068-QUBT-692990"
     }
   ]
 }
