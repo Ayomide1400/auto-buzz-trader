@@ -4916,6 +4916,17 @@
       "timestamp": "2026-12-04T19:55:26.583707Z",
       "orderId": "642f20b5-7cae-4e74-b60b-2f271dca4d97",
       "matchedBuyId": "buy-1796374486747-INFQ-229199"
+    },
+    {
+      "id": "buy-1796439649262-S-582120",
+      "kind": "buy",
+      "symbol": "S",
+      "qty": 1,
+      "price": 31.9,
+      "notional": 31.9,
+      "reason": "Newly appeared on the trending list",
+      "timestamp": "2026-12-05T03:00:49.262Z",
+      "orderId": "1409ae01-1bd1-435e-a1aa-cd02d9e21712"
     }
   ]
 }
