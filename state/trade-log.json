@@ -4927,6 +4927,17 @@
       "reason": "Newly appeared on the trending list",
       "timestamp": "2026-12-05T03:00:49.262Z",
       "orderId": "1409ae01-1bd1-435e-a1aa-cd02d9e21712"
+    },
+    {
+      "id": "sell-1796698394033-S-490087",
+      "kind": "sell",
+      "symbol": "S",
+      "qty": 1,
+      "price": 32.16,
+      "realizedPl": -0.35,
+      "reason": "Dropped off the trending list",
+      "timestamp": "2026-12-08T02:53:14.033Z",
+      "matchedBuyId": "buy-1796439649262-S-582120"
     }
   ]
 }
