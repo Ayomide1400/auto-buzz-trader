@@ -4938,6 +4938,17 @@
       "reason": "Dropped off the trending list",
       "timestamp": "2026-12-08T02:53:14.033Z",
       "matchedBuyId": "buy-1796439649262-S-582120"
+    },
+    {
+      "id": "buy-1796698395544-NUAI-888202",
+      "kind": "buy",
+      "symbol": "NUAI",
+      "qty": 6,
+      "price": 5.74,
+      "notional": 34.44,
+      "reason": "Newly appeared on the trending list",
+      "timestamp": "2026-12-08T02:53:15.544Z",
+      "orderId": "2f7cc66f-9a02-4c8d-a3b9-e265ab69c7da"
     }
   ]
 }
