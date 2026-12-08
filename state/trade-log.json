@@ -4961,6 +4961,39 @@
       "timestamp": "2026-12-08T15:42:06.38276Z",
       "orderId": "1e905545-cd9e-4e77-9889-2d87e06651b2",
       "matchedBuyId": "buy-1796698395544-NUAI-888202"
+    },
+    {
+      "id": "buy-1796774333158-SAIL-165263",
+      "kind": "buy",
+      "symbol": "SAIL",
+      "qty": 1,
+      "price": 25.94,
+      "notional": 25.94,
+      "reason": "Newly appeared on the trending list",
+      "timestamp": "2026-12-08T23:58:53.158Z",
+      "orderId": "eb25188a-cbd9-458a-be1e-2829359c4650"
+    },
+    {
+      "id": "buy-1796774333169-BB-463084",
+      "kind": "buy",
+      "symbol": "BB",
+      "qty": 3,
+      "price": 11.13,
+      "notional": 33.39,
+      "reason": "Newly appeared on the trending list",
+      "timestamp": "2026-12-08T23:58:53.169Z",
+      "orderId": "25aeec10-8587-4c0f-a4c4-57b839683a7a"
+    },
+    {
+      "id": "buy-1796774333180-GENI-285701",
+      "kind": "buy",
+      "symbol": "GENI",
+      "qty": 5,
+      "price": 5.995,
+      "notional": 29.98,
+      "reason": "Newly appeared on the trending list",
+      "timestamp": "2026-12-08T23:58:53.180Z",
+      "orderId": "55dd5485-6a65-4aaa-9ebc-69c4cd3a8d55"
     }
   ]
 }
