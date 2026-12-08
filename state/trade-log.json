@@ -4949,6 +4949,18 @@
       "reason": "Newly appeared on the trending list",
       "timestamp": "2026-12-08T02:53:15.544Z",
       "orderId": "2f7cc66f-9a02-4c8d-a3b9-e265ab69c7da"
+    },
+    {
+      "id": "sell-1796774331561-NUAI-916573",
+      "kind": "sell",
+      "symbol": "NUAI",
+      "qty": 6,
+      "price": 5.45,
+      "realizedPl": -1.74,
+      "reason": "Stop-loss triggered automatically",
+      "timestamp": "2026-12-08T15:42:06.38276Z",
+      "orderId": "1e905545-cd9e-4e77-9889-2d87e06651b2",
+      "matchedBuyId": "buy-1796698395544-NUAI-888202"
     }
   ]
 }
