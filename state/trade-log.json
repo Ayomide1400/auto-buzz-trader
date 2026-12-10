@@ -5006,6 +5006,28 @@
       "timestamp": "2026-12-09T14:32:41.911376Z",
       "orderId": "b2237f05-de16-4028-b2c5-7b2a8bb67ca2",
       "matchedBuyId": "buy-1796774333158-SAIL-165263"
+    },
+    {
+      "id": "sell-1796875231103-BB-839789",
+      "kind": "sell",
+      "symbol": "BB",
+      "qty": 3,
+      "price": 10.71,
+      "realizedPl": -1.23,
+      "reason": "Dropped off the trending list",
+      "timestamp": "2026-12-10T04:00:31.103Z",
+      "matchedBuyId": "buy-1796774333169-BB-463084"
+    },
+    {
+      "id": "sell-1796875231129-GENI-732134",
+      "kind": "sell",
+      "symbol": "GENI",
+      "qty": 5,
+      "price": 6.01,
+      "realizedPl": -0.07,
+      "reason": "Dropped off the trending list",
+      "timestamp": "2026-12-10T04:00:31.129Z",
+      "matchedBuyId": "buy-1796774333180-GENI-285701"
     }
   ]
 }
