@@ -5028,6 +5028,50 @@
       "reason": "Dropped off the trending list",
       "timestamp": "2026-12-10T04:00:31.129Z",
       "matchedBuyId": "buy-1796774333180-GENI-285701"
+    },
+    {
+      "id": "buy-1796875232696-CHWY-138045",
+      "kind": "buy",
+      "symbol": "CHWY",
+      "qty": 1,
+      "price": 26.365,
+      "notional": 26.36,
+      "reason": "Newly appeared on the trending list",
+      "timestamp": "2026-12-10T04:00:32.696Z",
+      "orderId": "2c676e4d-64d4-48b0-9c92-b2767ee2fe4b"
+    },
+    {
+      "id": "buy-1796875232708-CIFR-481391",
+      "kind": "buy",
+      "symbol": "CIFR",
+      "qty": 4,
+      "price": 7.575,
+      "notional": 30.3,
+      "reason": "Newly appeared on the trending list",
+      "timestamp": "2026-12-10T04:00:32.708Z",
+      "orderId": "9db36e22-6afc-48bd-a19c-c744bb02b29a"
+    },
+    {
+      "id": "buy-1796875232719-KLAR-666523",
+      "kind": "buy",
+      "symbol": "KLAR",
+      "qty": 2,
+      "price": 15.115,
+      "notional": 30.23,
+      "reason": "Newly appeared on the trending list",
+      "timestamp": "2026-12-10T04:00:32.719Z",
+      "orderId": "b66871fd-3ec7-4972-a995-b39fbc145177"
+    },
+    {
+      "id": "buy-1796875232730-UNG-145221",
+      "kind": "buy",
+      "symbol": "UNG",
+      "qty": 3,
+      "price": 10.39,
+      "notional": 31.17,
+      "reason": "Newly appeared on the trending list",
+      "timestamp": "2026-12-10T04:00:32.730Z",
+      "orderId": "12df251a-3612-4ad6-a926-b710ebcbf9dd"
     }
   ]
 }
