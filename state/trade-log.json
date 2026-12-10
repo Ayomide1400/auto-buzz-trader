@@ -4994,6 +4994,18 @@
       "reason": "Newly appeared on the trending list",
       "timestamp": "2026-12-08T23:58:53.180Z",
       "orderId": "55dd5485-6a65-4aaa-9ebc-69c4cd3a8d55"
+    },
+    {
+      "id": "sell-1796875228992-SAIL-228924",
+      "kind": "sell",
+      "symbol": "SAIL",
+      "qty": 1,
+      "price": 24.45,
+      "realizedPl": -1.49,
+      "reason": "Stop-loss triggered automatically",
+      "timestamp": "2026-12-09T14:32:41.911376Z",
+      "orderId": "b2237f05-de16-4028-b2c5-7b2a8bb67ca2",
+      "matchedBuyId": "buy-1796774333158-SAIL-165263"
     }
   ]
 }
