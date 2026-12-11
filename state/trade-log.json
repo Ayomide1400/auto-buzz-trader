@@ -5072,6 +5072,50 @@
       "reason": "Newly appeared on the trending list",
       "timestamp": "2026-12-10T04:00:32.730Z",
       "orderId": "12df251a-3612-4ad6-a926-b710ebcbf9dd"
+    },
+    {
+      "id": "sell-1796970600714-CHWY-8435",
+      "kind": "sell",
+      "symbol": "CHWY",
+      "qty": 1,
+      "price": 24.57,
+      "realizedPl": -2.02,
+      "reason": "Dropped off the trending list",
+      "timestamp": "2026-12-11T06:30:00.714Z",
+      "matchedBuyId": "buy-1796875232696-CHWY-138045"
+    },
+    {
+      "id": "sell-1796970600744-CIFR-125059",
+      "kind": "sell",
+      "symbol": "CIFR",
+      "qty": 4,
+      "price": 7.34,
+      "realizedPl": -0.2,
+      "reason": "Dropped off the trending list",
+      "timestamp": "2026-12-11T06:30:00.744Z",
+      "matchedBuyId": "buy-1796875232708-CIFR-481391"
+    },
+    {
+      "id": "sell-1796970600773-KLAR-633639",
+      "kind": "sell",
+      "symbol": "KLAR",
+      "qty": 2,
+      "price": 14.6,
+      "realizedPl": -1.02,
+      "reason": "Dropped off the trending list",
+      "timestamp": "2026-12-11T06:30:00.773Z",
+      "matchedBuyId": "buy-1796875232719-KLAR-666523"
+    },
+    {
+      "id": "sell-1796970600811-UNG-224892",
+      "kind": "sell",
+      "symbol": "UNG",
+      "qty": 3,
+      "price": 11.3,
+      "realizedPl": 1.05,
+      "reason": "Dropped off the trending list",
+      "timestamp": "2026-12-11T06:30:00.811Z",
+      "matchedBuyId": "buy-1796875232730-UNG-145221"
     }
   ]
 }
